@@ -77,3 +77,7 @@ Create a file with the name of ‘**webapp.js**’ and run a ‘**node.js**’ s
 4. Add those screenshots to your assignment folder and make sure they are submitted with your submission.
 
 Note: If there are any unexpected problems running the **webapp.js**, you can try clearing out the browser cache.
+![HomePage](image.png)
+![Bio Page](image-2.png)
+![Contact Page](image-3.png)
+
