@@ -1,5 +1,13 @@
 {
+  "name": "homework-3-ahlersn13",
+  "version": "1.0.0",
+  "main": "webapp.js",
+  "scripts": {
+    "start": "node webapp.js"
+  },
+
   "dependencies": {
     "express": "^5.1.0"
   }
 }
+
