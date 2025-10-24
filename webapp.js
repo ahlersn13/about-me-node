@@ -44,4 +44,10 @@ app.get("/bio", function(req,res) {
             `);
 });
 
-app.listen(8002)
+let port = process.env.PORT;
+
+// If running locally, use the static port 8002
+if (!port) {
+  port = 8002;
+}
+app.listen(port);
